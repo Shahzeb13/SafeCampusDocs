@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SafeCampus - Modern Campus Safety Management</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        @import url('https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap');
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "secondary-fixed": "#dce2f3",
+                        "on-secondary-fixed": "#151c27",
+                        "outline-variant": "#c1c6d7",
+                        "on-tertiary": "#ffffff",
+                        "outline": "#727786",
+                        "inverse-on-surface": "#f1f1f1",
+                        "tertiary": "#845300",
+                        "surface-dim": "#dadada",
+                        "secondary-container": "#dce2f3",
+                        "surface-container-high": "#e8e8e8",
+                        "on-secondary": "#ffffff",
+                        "tertiary-container": "#a66900",
+                        "surface-tint": "#0059c5",
+                        "inverse-surface": "#303030",
+                        "secondary": "#585f6c",
+                        "primary-fixed": "#d8e2ff",
+                        "primary-container": "#0070f3",
+                        "on-tertiary-fixed": "#2a1700",
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#e2e2e2",
+                        "on-tertiary-fixed-variant": "#653e00",
+                        "on-secondary-container": "#5e6572",
+                        "background": "#f9f9f9",
+                        "on-primary-fixed-variant": "#004397",
+                        "on-secondary-fixed-variant": "#404754",
+                        "on-background": "#1b1b1b",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary": "#ffffff",
+                        "on-primary-container": "#ffffff",
+                        "surface-container-highest": "#e2e2e2",
+                        "secondary-fixed-dim": "#c0c7d6",
+                        "on-primary-fixed": "#001a43",
+                        "surface-bright": "#f9f9f9",
+                        "on-surface-variant": "#414754",
+                        "error": "#ba1a1a",
+                        "on-error-container": "#93000a",
+                        "tertiary-fixed-dim": "#ffb95f",
+                        "inverse-primary": "#aec6ff",
+                        "tertiary-fixed": "#ffddb8",
+                        "on-surface": "#1b1b1b",
+                        "on-tertiary-container": "#ffffff",
+                        "on-error": "#ffffff",
+                        "surface-container-low": "#f3f3f3",
+                        "surface-container": "#eeeeee",
+                        "surface": "#f9f9f9",
+                        "primary": "#0058c3",
+                        "primary-fixed-dim": "#aec6ff"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "40px",
+                        "margin-desktop": "32px",
+                        "xs": "4px",
+                        "sm": "8px",
+                        "gutter": "20px",
+                        "lg": "24px",
+                        "md": "16px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-lg-mobile": ["Geist"],
+                        "display": ["Geist"],
+                        "headline-lg": ["Geist"],
+                        "label-mono": ["JetBrains Mono"],
+                        "caption": ["Geist"],
+                        "headline-md": ["Geist"],
+                        "body-md": ["Geist"],
+                        "body-lg": ["Geist"]
+                    },
+                    "fontSize": {
+                        "headline-lg-mobile": ["24px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "display": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "label-mono": ["13px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "caption": ["12px", { "lineHeight": "1.4", "fontWeight": "500" }],
+                        "headline-md": ["20px", { "lineHeight": "1.4", "fontWeight": "500" }],
+                        "body-md": ["14px", { "lineHeight": "1.5", "fontWeight": "400" }],
+                        "body-lg": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background font-body-lg antialiased">
+<!-- TopAppBar -->
+<header class="bg-surface dark:bg-on-background w-full z-50 border-b border-outline-variant dark:border-outline docked full-width top-0 sticky">
+<div class="flex justify-between items-center w-full px-margin-desktop h-20 max-w-[1440px] mx-auto">
+<div class="font-headline-md text-headline-md font-bold text-on-surface dark:text-surface-bright flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">shield</span>
+                SafeCampus
+            </div>
+<nav class="hidden md:flex items-center gap-lg font-body-lg text-body-lg">
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Solutions</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Platform</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Resources</a>
+<a class="text-secondary dark:text-secondary-fixed-dim hover:text-primary dark:hover:text-primary-fixed transition-colors duration-200" href="#">Pricing</a>
+</nav>
+<button class="bg-on-background text-surface-container-lowest px-lg py-sm rounded hover:opacity-90 transition-opacity font-body-md text-body-md whitespace-nowrap">
+                Request Demo
+            </button>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative w-full overflow-hidden bg-background">
+<div class="absolute inset-0 z-0">
+<img alt="Minimalist architectural university building" class="w-full h-full object-cover object-center opacity-40" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDAWXaU583nj1nbvY3MCx7pRZic7Ppk74nnjzDcGKQkdFVE2OQ_lthCUP7tFOobNPGlvaRyDe085X8OKYlYlkRdMvYN2m4kLIp3FRVIgFyztdlXbhZDBrsW1a_otQk9z-cDwiCv6Z0dW71R9On82mQYH3gMfZSZfQPlkwIkjJolcHOS2oAi0_2MK-1-JEI6rbky3E70t3RabMdaghoRL-HxPXbjaQ2UJjJXWczI5JdScumuA7FoK5WymvU512oNY5JeXXBNa3Xl8vi-"/>
+</div>
+<div class="relative z-10 max-w-[1440px] mx-auto px-margin-mobile md:px-margin-desktop py-[160px] md:py-[240px]">
+<div class="max-w-3xl">
+<div class="inline-flex items-center gap-2 px-sm py-xs border border-outline rounded-full mb-lg bg-surface/50 backdrop-blur-sm">
+<span class="w-2 h-2 rounded-full bg-primary"></span>
+<span class="font-label-mono text-label-mono text-on-surface uppercase tracking-wider">SafeCampus v2.0 is now live</span>
+</div>
+<h1 class="font-display text-display text-on-background mb-lg leading-tight">Modern Campus Safety<br/>Management for Institutions</h1>
+<p class="font-headline-md text-headline-md text-on-surface-variant max-w-xl font-normal mb-xl">
+                Manage incidents, SOS alerts, and security coordination from one unified platform built for structural stability.
+            </p>
+<div class="flex flex-col sm:flex-row items-center gap-md">
+<button class="w-full sm:w-auto bg-on-background text-surface-container-lowest px-xl py-md rounded hover:opacity-90 transition-opacity font-body-lg text-body-lg">
+                    Request a Demo
+                </button>
+<button class="w-full sm:w-auto border border-outline bg-surface/50 backdrop-blur-sm text-on-background px-xl py-md rounded hover:bg-surface-container-low transition-colors font-body-lg text-body-lg">
+                    Learn More
+                </button>
+</div>
+</div>
+</div>
+</section>
+<!-- Features Grid -->
+<section class="w-full px-margin-mobile md:px-margin-desktop py-xl max-w-[1440px] mx-auto bg-surface-container-low border-y border-outline-variant">
+<div class="mb-xl">
+<span class="font-label-mono text-label-mono text-on-surface-variant uppercase tracking-widest">Platform Capabilities</span>
+<h2 class="font-headline-lg text-headline-lg text-on-background mt-sm">Comprehensive Security Infrastructure</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-px bg-outline-variant">
+<!-- Feature 1 -->
+<div class="bg-surface-container-lowest p-xl hover:bg-surface transition-colors">
+<span class="material-symbols-outlined text-on-background mb-lg text-[32px] font-light">report</span>
+<h3 class="font-headline-md text-headline-md text-on-background mb-sm">Incident Reporting</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Streamlined workflows for reporting and tracking campus incidents in real-time with comprehensive audit trails.</p>
+</div>
+<!-- Feature 2 -->
+<div class="bg-surface-container-lowest p-xl hover:bg-surface transition-colors">
+<span class="material-symbols-outlined text-error mb-lg text-[32px] font-light">emergency</span>
+<h3 class="font-headline-md text-headline-md text-on-background mb-sm">SOS Alert System</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Immediate panic button functionality integrating directly with campus security dispatch for rapid response.</p>
+</div>
+<!-- Feature 3 -->
+<div class="bg-surface-container-lowest p-xl hover:bg-surface transition-colors">
+<span class="material-symbols-outlined text-on-background mb-lg text-[32px] font-light">group</span>
+<h3 class="font-headline-md text-headline-md text-on-background mb-sm">Security Team Coordination</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Geospatial tracking and communication tools to deploy personnel effectively during critical events.</p>
+</div>
+<!-- Feature 4 -->
+<div class="bg-surface-container-lowest p-xl hover:bg-surface transition-colors">
+<span class="material-symbols-outlined text-on-background mb-lg text-[32px] font-light">dashboard</span>
+<h3 class="font-headline-md text-headline-md text-on-background mb-sm">Admin Dashboard</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Centralized command center providing high-level metrics, active alerts, and detailed reporting analytics.</p>
+</div>
+<!-- Feature 5 -->
+<div class="bg-surface-container-lowest p-xl hover:bg-surface transition-colors">
+<span class="material-symbols-outlined text-on-background mb-lg text-[32px] font-light">domain</span>
+<h3 class="font-headline-md text-headline-md text-on-background mb-sm">Multi-Campus Support</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Scalable architecture designed to manage distinct campus locations from a single organizational instance.</p>
+</div>
+<!-- Feature 6 -->
+<div class="bg-surface-container-lowest p-xl hover:bg-surface transition-colors">
+<span class="material-symbols-outlined text-primary mb-lg text-[32px] font-light">notifications_active</span>
+<h3 class="font-headline-md text-headline-md text-on-background mb-sm">Real-Time Notifications</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Multi-channel mass communication system to broadcast critical updates to students and faculty instantly.</p>
+</div>
+</div>
+</section>
+<!-- Value Proposition -->
+<section class="w-full px-margin-mobile md:px-margin-desktop py-[120px] max-w-[1440px] mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-[80px] items-center">
+<div class="space-y-lg">
+<h2 class="font-display text-display text-on-background">Security through Clarity.</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                        Our platform is engineered to remove friction during critical moments. By consolidating disparate security systems into one unified interface, we enable rapid, decisive action.
+                    </p>
+<ul class="space-y-md pt-md">
+<li class="flex items-start gap-md">
+<span class="material-symbols-outlined text-primary mt-1" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<div>
+<span class="block font-body-md text-body-md font-medium text-on-background">Improve campus safety response</span>
+<span class="block font-body-md text-body-md text-on-surface-variant">Reduce response times by an average of 40%.</span>
+</div>
+</li>
+<li class="flex items-start gap-md">
+<span class="material-symbols-outlined text-primary mt-1" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<div>
+<span class="block font-body-md text-body-md font-medium text-on-background">Centralize incident management</span>
+<span class="block font-body-md text-body-md text-on-surface-variant">One source of truth for all security data.</span>
+</div>
+</li>
+<li class="flex items-start gap-md">
+<span class="material-symbols-outlined text-primary mt-1" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<div>
+<span class="block font-body-md text-body-md font-medium text-on-background">Better coordination</span>
+<span class="block font-body-md text-body-md text-on-surface-variant">Seamless communication between dispatch and guards.</span>
+</div>
+</li>
+</ul>
+</div>
+<div class="relative h-[600px] border border-outline-variant bg-surface rounded-lg overflow-hidden flex items-center justify-center p-xl">
+<img alt="Modern Campus Architecture" class="absolute inset-0 w-full h-full object-cover opacity-30 grayscale" data-alt="A striking, high-contrast black and white architectural photograph of a modern university campus building. The composition features clean geometric lines, vast glass facades reflecting light, and a minimalist aesthetic. The image conveys a sense of institutional security, clarity, and premium modern design, aligning with a corporate professional style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD9Th4UKrmEGEKjpxd434wYFFI-HF9idbGU5tQPRHEHCMo-8VhEWjfSJ5HW_2YAFuFaExONodPZumNTfS_MgHvM-ZFnJ15PAtY_IUTckdGBCNlU4fmYnOW0LYWuq2-mmn9kB2FUznyyVnkRCcBUCzvimaNnKZ5wJ2D5o1HXjL8DurfJe5JF3XV_4zfALre9wkODcbLXv6Oc0RBglm4mRZaDHKj3u2cemQ-vicTns9Kf44Q5qaAOei8eg_pweL3fistokixeA74JeCZM"/>
+<div class="relative z-10 w-full max-w-sm bg-surface-container-lowest border border-outline-variant rounded p-lg shadow-[0px_4px_12px_rgba(0,0,0,0.03)] backdrop-blur-sm">
+<div class="flex justify-between items-center mb-md border-b border-outline-variant pb-sm">
+<span class="font-label-mono text-label-mono text-on-surface-variant">SYS_STAT</span>
+<span class="font-label-mono text-label-mono text-primary">SECURE</span>
+</div>
+<div class="space-y-sm">
+<div class="h-2 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-on-background w-[85%]"></div>
+</div>
+<div class="h-2 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-outline w-[60%]"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Form Section -->
+<section class="w-full px-margin-mobile md:px-margin-desktop py-xl max-w-3xl mx-auto mb-[120px]">
+<div class="border border-outline-variant p-[40px] md:p-[64px] bg-surface-container-lowest">
+<h2 class="font-headline-lg text-headline-lg text-on-background mb-lg">Bring SafeCampus to Your Institution</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-xl">Fill out the form below and our enterprise team will be in touch within 24 hours.</p>
+<form class="space-y-lg">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-lg">
+<div class="space-y-sm">
+<label class="block font-caption text-caption text-on-background">Name</label>
+<input class="w-full bg-transparent border border-outline-variant p-sm font-body-md text-body-md text-on-background focus:border-primary-container focus:ring-1 focus:ring-primary-container outline-none transition-colors rounded-none" placeholder="Jane Doe" type="text"/>
+</div>
+<div class="space-y-sm">
+<label class="block font-caption text-caption text-on-background">Institution / Organization</label>
+<input class="w-full bg-transparent border border-outline-variant p-sm font-body-md text-body-md text-on-background focus:border-primary-container focus:ring-1 focus:ring-primary-container outline-none transition-colors rounded-none" placeholder="University Name" type="text"/>
+</div>
+</div>
+<div class="space-y-sm">
+<label class="block font-caption text-caption text-on-background">Email</label>
+<input class="w-full bg-transparent border border-outline-variant p-sm font-body-md text-body-md text-on-background focus:border-primary-container focus:ring-1 focus:ring-primary-container outline-none transition-colors rounded-none" placeholder="jane@university.edu" type="email"/>
+</div>
+<div class="space-y-sm">
+<label class="block font-caption text-caption text-on-background">Tell us about yourself</label>
+<textarea class="w-full bg-transparent border border-outline-variant p-sm font-body-md text-body-md text-on-background focus:border-primary-container focus:ring-1 focus:ring-primary-container outline-none transition-colors rounded-none resize-y" placeholder="Briefly describe your current safety infrastructure..." rows="4"></textarea>
+</div>
+<button class="w-full bg-on-background text-surface-container-lowest py-md font-body-md text-body-md hover:opacity-90 transition-opacity mt-md" type="submit">
+                        Send Inquiry
+                    </button>
+</form>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-on-background w-full border-t border-outline-variant dark:border-outline full-width bottom-0">
+<div class="flex flex-col md:flex-row justify-between items-center w-full px-margin-desktop py-lg max-w-[1440px] mx-auto gap-md">
+<div class="font-headline-md text-headline-md font-bold text-on-surface dark:text-surface-bright flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">shield</span>
+                SafeCampus
+            </div>
+<nav class="flex flex-wrap justify-center gap-lg font-caption text-caption">
+<a class="text-on-surface-variant dark:text-outline-variant hover:underline transition-all opacity-80 hover:opacity-100" href="#">Privacy Policy</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:underline transition-all opacity-80 hover:opacity-100" href="#">Terms of Service</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:underline transition-all opacity-80 hover:opacity-100" href="#">Security</a>
+<a class="text-on-surface-variant dark:text-outline-variant hover:underline transition-all opacity-80 hover:opacity-100" href="#">Contact</a>
+</nav>
+<div class="font-caption text-caption text-on-surface-variant dark:text-outline-variant opacity-80">
+                © 2024 SafeCampus. All rights reserved.
+            </div>
+</div>
+</footer>
+</body></html>

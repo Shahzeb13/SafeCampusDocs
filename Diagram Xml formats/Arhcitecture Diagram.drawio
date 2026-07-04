@@ -1,0 +1,148 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="SafeCampus Architecture" id="8sQEOoy1VKwg4K1w15SS">
+    <mxGraphModel dx="2364" dy="695" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="1600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="dR3NXWMMlB2NSA6B8uS3-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontStyle=1;verticalAlign=top;spacingTop=18;" value="CLIENTS" vertex="1">
+          <mxGeometry height="125" width="920" x="40" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="dR3NXWMMlB2NSA6B8uS3-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#ffffff;" value="React Native Mobile App&lt;br&gt;(Student/Staff/Security)" vertex="1">
+          <mxGeometry height="58" width="260" x="95" y="63.5" as="geometry" />
+        </mxCell>
+        <mxCell id="dR3NXWMMlB2NSA6B8uS3-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#ffffff;" value="React Admin Dashboard&#xa;(Admin/Security Officer)" vertex="1">
+          <mxGeometry height="70" width="260" x="670" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="dR3NXWMMlB2NSA6B8uS3-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontStyle=1;verticalAlign=top;spacingTop=16;" value="APPLICATION TIER" vertex="1">
+          <mxGeometry height="135" width="825" x="245" y="205" as="geometry" />
+        </mxCell>
+        <mxCell id="dR3NXWMMlB2NSA6B8uS3-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#ffffff;" value="Node.js + Express Backend" vertex="1">
+          <mxGeometry height="58" width="245" x="615" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="dR3NXWMMlB2NSA6B8uS3-6" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontStyle=1;verticalAlign=top;spacingTop=16;" value="NOTIFICATION SERVICE" vertex="1">
+          <mxGeometry height="125" width="630" x="-270" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="dR3NXWMMlB2NSA6B8uS3-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#ffffff;" value="Firebase Cloud Messaging" vertex="1">
+          <mxGeometry height="58" width="240" x="85" y="455" as="geometry" />
+        </mxCell>
+        <mxCell id="dR3NXWMMlB2NSA6B8uS3-8" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontStyle=1;verticalAlign=top;spacingTop=16;" value="SPECIALIZED SERVICE" vertex="1">
+          <mxGeometry height="125" width="315" x="380" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="dR3NXWMMlB2NSA6B8uS3-9" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#ffffff;" value="Image Processing Model" vertex="1">
+          <mxGeometry height="58" width="220" x="427.5" y="454" as="geometry" />
+        </mxCell>
+        <mxCell id="dR3NXWMMlB2NSA6B8uS3-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#000000;fontStyle=1;verticalAlign=top;spacingTop=16;" value="DATA TIER" vertex="1">
+          <mxGeometry height="125" width="395" x="720" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="dR3NXWMMlB2NSA6B8uS3-11" parent="1" style="shape=cylinder3d;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;strokeColor=#000000;fillColor=#ffffff;" value="MongoDB Database&#xa;(Users, Incidents, Scan Results, Notifications)" vertex="1">
+          <mxGeometry height="82" width="210" x="812.5" y="453" as="geometry" />
+        </mxCell>
+        <mxCell id="dR3NXWMMlB2NSA6B8uS3-12" edge="1" parent="1" source="dR3NXWMMlB2NSA6B8uS3-2" style="endArrow=block;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" target="dR3NXWMMlB2NSA6B8uS3-5" value="Submit incident / SOS">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="225" y="270" />
+              <mxPoint x="615" y="270" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dR3NXWMMlB2NSA6B8uS3-13" edge="1" parent="1" source="dR3NXWMMlB2NSA6B8uS3-3" style="endArrow=block;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" target="dR3NXWMMlB2NSA6B8uS3-5" value="View / assign / update case">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="800" y="180" />
+              <mxPoint x="738" y="180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dR3NXWMMlB2NSA6B8uS3-14" edge="1" parent="1" source="dR3NXWMMlB2NSA6B8uS3-5" style="endArrow=block;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;dashed=1;" target="dR3NXWMMlB2NSA6B8uS3-3" value="Dashboard response">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="895" y="274" />
+              <mxPoint x="895" y="122" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dR3NXWMMlB2NSA6B8uS3-15" edge="1" parent="1" source="dR3NXWMMlB2NSA6B8uS3-5" style="endArrow=block;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" target="dR3NXWMMlB2NSA6B8uS3-11" value="Store / fetch data">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="738" y="380" />
+              <mxPoint x="920" y="380" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dR3NXWMMlB2NSA6B8uS3-16" edge="1" parent="1" source="dR3NXWMMlB2NSA6B8uS3-11" style="endArrow=block;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;dashed=1;" target="dR3NXWMMlB2NSA6B8uS3-5" value="Return data">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="815" y="472" />
+              <mxPoint x="760" y="472" />
+              <mxPoint x="760" y="303" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dR3NXWMMlB2NSA6B8uS3-17" edge="1" parent="1" style="endArrow=block;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" value="Send media URL">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="555" y="280" />
+              <mxPoint x="555" y="461" />
+            </Array>
+            <mxPoint x="615" y="280" as="sourcePoint" />
+            <mxPoint x="555" y="461" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dR3NXWMMlB2NSA6B8uS3-18" edge="1" parent="1" source="dR3NXWMMlB2NSA6B8uS3-9" style="endArrow=block;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;dashed=1;" value="Scan result">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="463" y="300" />
+              <mxPoint x="618" y="300" />
+            </Array>
+            <mxPoint x="462.5" y="442" as="sourcePoint" />
+            <mxPoint x="617.5" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dR3NXWMMlB2NSA6B8uS3-19" edge="1" parent="1" source="dR3NXWMMlB2NSA6B8uS3-5" style="endArrow=block;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;" target="dR3NXWMMlB2NSA6B8uS3-7" value="Send push notification">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint as="offset" />
+            <Array as="points">
+              <mxPoint x="210" y="290" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dR3NXWMMlB2NSA6B8uS3-20" edge="1" parent="1" source="dR3NXWMMlB2NSA6B8uS3-7" style="endArrow=block;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;dashed=1;" target="dR3NXWMMlB2NSA6B8uS3-2" value="Notify user">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="160" y="210" />
+              <mxPoint x="160" y="210" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dR3NXWMMlB2NSA6B8uS3-22" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#000000;fillColor=#ffffff;" value="NodeMailer Smtp Service" vertex="1">
+          <mxGeometry height="58" width="240" x="-240" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="dR3NXWMMlB2NSA6B8uS3-24" edge="1" parent="1" source="dR3NXWMMlB2NSA6B8uS3-5" style="endArrow=block;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=0.162;exitY=0.943;exitDx=0;exitDy=0;exitPerimeter=0;" value="Send media URL">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="655" y="330" />
+              <mxPoint x="-100" y="330" />
+            </Array>
+            <mxPoint x="-40" y="330" as="sourcePoint" />
+            <mxPoint x="-100" y="460" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dR3NXWMMlB2NSA6B8uS3-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Gmail Backup Service" vertex="1">
+          <mxGeometry height="30" width="120" x="-40" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="dR3NXWMMlB2NSA6B8uS3-26" edge="1" parent="1" source="dR3NXWMMlB2NSA6B8uS3-22" style="endArrow=block;html=1;rounded=0;edgeStyle=orthogonalEdgeStyle;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;" target="dR3NXWMMlB2NSA6B8uS3-2" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-180" y="106" />
+            </Array>
+            <mxPoint x="-160" y="360" as="sourcePoint" />
+            <mxPoint x="-220" y="541" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="dR3NXWMMlB2NSA6B8uS3-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Send Email" vertex="1">
+          <mxGeometry height="30" width="60" x="-190" y="220" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
